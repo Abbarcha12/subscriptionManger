@@ -1,0 +1,39 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://89.167.8.202:8000/",
+    "ANTHROPIC_AUTH_TOKEN": "sk-proxy-ed600ec0f8593047a8b7e437bb343228a93f9b18f453bb8f",
+    "ANTHROPIC_MODEL": "claude-opus-4.6",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-4.6",
+    "ANTHROPIC_SMALL_FAST_MODEL": "claude-opus-4.6",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-opus-4.6",
+    "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(curl -sIL \"https://mcp.so/.claude-plugin/marketplace.json\")",
+      "Bash(CLAUDECODE= claude plugin marketplace remove gmickel-claude-marketplace)"
+    ],
+    "deny": []
+  },
+  "model": "opus",
+  "enableAllProjectMcpServers": true,
+  "statusLine": {
+    "type": "command",
+    "command": "sh -lc 'cat >/dev/null; printf \"\\033[01;32m%s@%s\\033[00m:\\033[01;34m%s\\033[00m\" \"$(whoami)\" \"$(hostname -s)\" \"$(pwd)\"'"
+  },
+  "enabledPlugins": {
+    "context7@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "github@claude-plugins-official": false,
+    "code-simplifier@claude-plugins-official": true,
+    "figma@claude-plugins-official": false,
+    "supabase@claude-plugins-official": true,
+    "stripe@claude-plugins-official": true
+  },
+  "syntaxHighlightingDisabled": false,
+  "fastMode": true,
+  "autoUpdatesChannel": "latest",
+  "autoMemoryEnabled": false
+}
